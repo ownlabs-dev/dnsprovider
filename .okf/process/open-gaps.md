@@ -14,7 +14,7 @@ sources:
     title: Design conversation
     author: human:danielgtmn
     last_modified: 2026-12-04
-generated: { by: claude-code/claude-opus-5-5, at: 2026-12-04T11:00:00Z }
+generated: { by: claude-code/claude-opus-5-5, at: 2026-12-04T11:10:00Z }
 ---
 
 # Open
@@ -23,7 +23,7 @@ generated: { by: claude-code/claude-opus-5-5, at: 2026-12-04T11:00:00Z }
 * **INWX** follows libdns/inwx, not a published spec: apex name `""` on create, how long TXT values are stored, the error codes, whether `updateRecord` accepts only `id` and `ttl`, and that a two-factor code is refused when reused (taken from lego's INWX provider) are unconfirmed.
 * **Hetzner:** whether values come back with relative names (handled as relative to the zone) and how TXT strings over 255 bytes are returned is unconfirmed.
 * **Cloudflare:** the zone ID cache is never cleared (a deleted and re-created zone needs a new Provider); changes over 200 operations are several transactions; the batch size limit per plan is assumed; that a proxied record's TTL cannot be patched follows Cloudflare's docs, not a test.
-* **Repository:** on GitHub (`ownlabs-dev/dnsprovider`) without a release; the wiki workflow needs the wiki created once.
+* **Repository:** on GitHub (`ownlabs-dev/dnsprovider`) without a release.
 * **OwnMail** does not use it yet; the opt-in "set records myself" flow is not designed.[^conversation]
 * **Fuzzing** locally showed throughput dropping to 0 execs/s after a few seconds without a failure; a 3-million-input random stress run found no hang. Worth watching in CI.
 
