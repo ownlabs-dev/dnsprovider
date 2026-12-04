@@ -1,0 +1,7 @@
+/.serena/
+/bin/
+/dist/
+*.key
+/.tmp/
+/.okf/viz.html
+/.okf/viz.html

@@ -1,0 +1,33 @@
+name: Bug report
+description: Something does not work as described
+labels: ["type: bug"]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened
+      description: What you did, what you expected and what happened instead. Never paste credentials, keys or host names you want to keep private.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      description: Ideally a short Go test.
+      render: go
+  - type: input
+    id: version
+    attributes:
+      label: dnsprovider version
+      description: From your go.mod.
+      placeholder: v0.1.0
+    validations:
+      required: true
+  - type: input
+    id: provider
+    attributes:
+      label: Provider
+      description: hetzner, cloudflare, desec, inwx or memory, and the record types involved.
+      placeholder: cloudflare, MX and TXT
+    validations:
+      required: true
