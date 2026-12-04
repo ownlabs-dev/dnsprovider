@@ -10,12 +10,12 @@ sources:
   - id: contributing
     resource: /CONTRIBUTING.md
     title: CONTRIBUTING.md
-generated: { by: claude-code/claude-opus-5-5, at: 2026-12-04T09:00:00Z }
+generated: { by: claude-code/claude-opus-5-5, at: 2026-12-04T11:00:00Z }
 ---
 
 # Rules
 
-* `main` protected, pull requests merged with a merge commit; required checks `go`, `lint`, `commits`.[^agents]
+* `main` is protected by a repository ruleset like depot's: pull requests only (admins may bypass in a pull request, not by pushing), merge commits only, required checks `go`, `lint`, `commits`, no force pushes or deletion; merged branches are deleted. A second ruleset keeps release tags `v*` from being changed or deleted.[^agents]
 * Conventional Commits for every commit and PR title; the release version is computed from them.
 * Wiki, README and this bundle change in the same PR as the behaviour; validate the bundle with `uv run .claude/skills/validate/scripts/okf_validate.py .okf --strict`.
 * A new provider: package with redacting Config, fake, conformance test, live test, docs.[^contributing]
