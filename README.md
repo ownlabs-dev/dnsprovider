@@ -1,3 +1,9 @@
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/images/dnsprovider-logo-light.svg">
+  <source media="(prefers-color-scheme: light)" srcset="docs/images/dnsprovider-logo-dark.svg">
+  <img src="docs/images/dnsprovider-logo-dark.svg" alt="dnsprovider" height="56">
+</picture>
+
 # dnsprovider
 
 Read and change DNS records at the provider that hosts your zone, from Go,
